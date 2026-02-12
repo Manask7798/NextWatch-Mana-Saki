@@ -145,11 +145,26 @@ h1, h2, h3 {
   border: 1px solid rgba(255,255,255,0.1);
 }
 
-/* Label */
-[data-testid="stWidgetLabel"] > div > p,
-.stTextInput label {
+
+/*Labels */
+div[data-testid="stWidgetLabel"] label,
+div[data-testid="stWidgetLabel"] label p,
+div[data-testid="stWidgetLabel"] label span,
+div[data-testid="stWidgetLabel"] > div > p,
+div[data-testid="stWidgetLabel"] p,
+div[data-testid="stWidgetLabel"] span {
   color: #ffffff !important;
-  font-weight: 600;
+  font-weight: 600 !important;
+}
+
+div[data-testid="stMultiSelect"] label,
+div[data-testid="stMultiSelect"] label p,
+div[data-testid="stMultiSelect"] span,
+div[data-testid="stSlider"] label,
+div[data-testid="stSlider"] label p,
+div[data-testid="stSlider"] span {
+  color: #ffffff !important;
+  font-weight: 600 !important;
 }
 
 .stTextInput > div {
@@ -319,6 +334,13 @@ h1, h2, h3 {
   height: auto;
   border-radius: 12px;
   box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+/*Suchfeld-Label */
+div[data-testid="stTextInput"] label p,
+div[data-testid="stTextInput"] label span {
+  color: var(--text-muted) !important;   /* statt weiß */
+  font-weight: 500 !important;
+  font-size: 0.9rem;
 }
 
 </style>
